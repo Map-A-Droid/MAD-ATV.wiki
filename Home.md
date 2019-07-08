@@ -23,3 +23,6 @@ We have worked on some mostly pre-configured ROMs for scanning with MAD. Here th
 * Windows: USB burn tool [README](https://github.com/Map-A-Droid/MAD-ATV/blob/master/README_usbflashing.md) and [download](https://github.com/Map-A-Droid/MAD-ATV/releases/download/tools/USB_Burning_Tool_setup_v2.1.7.0.exe)
 * Windows: Burn card maker [README](https://github.com/Map-A-Droid/MAD-ATV/blob/master/README_sdflashing.md) and [download](https://github.com/Map-A-Droid/MAD-ATV/releases/download/tools/Burn_Card_Maker_V2.0.3.zip)
 * Linux/osX: Make your own boot card manually with directions from [here](https://www.cnx-software.com/2016/11/19/how-to-create-a-bootable-recovery-sd-card-for-amlogic-tv-boxes/)
+
+# Helping improve README files
+All of the READMEs were added to the git instead of the wiki so that you can submit PR's to make things better. If somebody has fixesor updates for the READMEs or wants to add pictures to them, please submit PRs.
