@@ -1,6 +1,13 @@
 Welcome to the MAD-ATV wiki!
 ![MAD-Banner](https://raw.githubusercontent.com/Map-A-Droid/MAD/master/static/banner_small_web.png)
 
+# Which box should I buy?
+* Make sure whatever you buy has 2gb of ram!
+* We have had a lot of good experience with the X96 mini
+* The R95S seems solid too, but has less testing
+* Half of the T95s1 boxes have been coming unable to flash, I no longer recommend this box.
+See the [Device-list](https://github.com/Map-A-Droid/MAD-device-list) for more boxes.
+
 # Download ROM
 We have worked on some mostly pre-configured ROMs for scanning with MAD. Here they are!
 <br>The first step is to download the right ROM for your box.
