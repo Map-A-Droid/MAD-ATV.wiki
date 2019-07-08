@@ -6,8 +6,12 @@ We have worked on some mostly pre-configured ROMs for scanning with MAD. Here th
 <br>Click [releases](https://github.com/Map-A-Droid/MAD-ATV/releases) to find them.
 
 # README
-<br> * If you have a T-95s you want this [README](https://github.com/Map-A-Droid/MAD-ATV/blob/master/README_t95s.md)
-<br> * If you have a X96 mini or a95x f1 or probably some other s905w boxes you want this [README](https://github.com/Map-A-Droid/MAD-ATV/blob/master/README_s905w.md)
-<br> * If you have a R95S or probably some other s905x box you want this [README](https://github.com/Map-A-Droid/MAD-ATV/blob/master/README_s905x.md)
+* If you have a T-95s you want this [README](https://github.com/Map-A-Droid/MAD-ATV/blob/master/README_t95s.md) <br>
+* If you have a X96 mini or a95x f1 or probably some other s905w boxes you want this [README](https://github.com/Map-A-Droid/MAD-ATV/blob/master/README_s905w.md) <br>
+* If you have a R95S or probably some other s905x box you want this [README](https://github.com/Map-A-Droid/MAD-ATV/blob/master/README_s905x.md)
 
 # Flashing instructions
+<br>I Recommend the USB burn tool but you have 2 options for windows and one for Linux/osX:
+* Windows: USB burn tool [README](https://github.com/Map-A-Droid/MAD-ATV/blob/master/README_usbflashing.md) and [download](https://github.com/Map-A-Droid/MAD-ATV/releases/download/tools/USB_Burning_Tool_setup_v2.1.7.0.exe)
+* Windows: Burn card maker [README](https://github.com/Map-A-Droid/MAD-ATV/blob/master/README_sdflashing.md) and [download](https://github.com/Map-A-Droid/MAD-ATV/releases/download/tools/Burn_Card_Maker_V2.0.3.zip)
+* Linux/osX: Make your own boot card manually with directions from [here](https://www.cnx-software.com/2016/11/19/how-to-create-a-bootable-recovery-sd-card-for-amlogic-tv-boxes/)
