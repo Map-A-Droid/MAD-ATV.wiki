@@ -1,4 +1,5 @@
 Welcome to the MAD-ATV wiki!
+![MAD-Banner](https://raw.githubusercontent.com/Map-A-Droid/MAD/master/static/banner_small_web.png)
 
 # Download ROM
 We have worked on some mostly pre-configured ROMs for scanning with MAD. Here they are!
