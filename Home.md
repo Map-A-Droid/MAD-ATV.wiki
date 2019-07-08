@@ -25,4 +25,4 @@ We have worked on some mostly pre-configured ROMs for scanning with MAD. Here th
 * Linux/osX: Make your own boot card manually with directions from [here](https://www.cnx-software.com/2016/11/19/how-to-create-a-bootable-recovery-sd-card-for-amlogic-tv-boxes/)
 
 # Helping improve README files
-All of the READMEs were added to the git instead of the wiki so that you can submit PR's to make things better. If somebody has fixesor updates for the READMEs or wants to add pictures to them, please submit PRs.
+All of the READMEs were added to the git instead of the wiki so that you can submit PR's to make things better. If somebody has fixes or updates for the READMEs or wants to add pictures to them, please submit PRs.
