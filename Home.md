@@ -12,7 +12,7 @@ See the [Device-list](https://github.com/Map-A-Droid/MAD-device-list) for more b
 # Download ROM
 We have worked on some mostly pre-configured ROMs for scanning with MAD. Here they are!
 <br>The first step is to download the right ROM for your box.
-<br>Click [releases](https://github.com/Map-A-Droid/MAD-ATV/releases/tag/RC4) to find them.
+<br>Click [releases](https://github.com/Map-A-Droid/MAD-ATV/releases) to find them.
 
 # Flashing instructions
 <br>I Recommend the USB burn tool but you have 2 options for windows and one for Linux/osX:
