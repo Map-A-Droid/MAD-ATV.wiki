@@ -25,6 +25,7 @@ We have worked on some mostly pre-configured ROMs for scanning with MAD. Here th
 * If you have a X96 mini or a95x f1 or probably some other s905w boxes you want this [README](https://github.com/Map-A-Droid/MAD-ATV/blob/master/README_s905w.md) <br>
 * If you have a R95S or probably some other s905x box you want this [README](https://github.com/Map-A-Droid/MAD-ATV/blob/master/README_s905x.md)
 * If you have issues, please see the [FAQ](https://github.com/Map-A-Droid/MAD-ATV/blob/master/FAQ.md)
+* To learn about files you can use to customize the MAD rom, see [this page:](https://github.com/Map-A-Droid/MAD-ATV/blob/master/README_madfiles.md)
 
 # Helping improve README files
 All of the READMEs were added to the git instead of the wiki so that you can submit PR's to make things better. If somebody has fixes or updates for the READMEs or wants to add pictures to them, please submit PRs. Also please help fill in the FAQ!
