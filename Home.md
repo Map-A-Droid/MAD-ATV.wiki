@@ -3,10 +3,12 @@ Welcome to the MAD-ATV wiki!
 
 # Which box should I buy?
 * Make sure whatever you buy has 2gb of ram!
-* Currently the a95xf1 seems to be the most reliable
+
+* The a95xf1 has had wide testing with no problems! This is what I recommend.
+
 * We have had a lot of good experience with the X96 mini until recently. See [FAQ #6](https://github.com/Map-A-Droid/MAD-ATV/blob/master/FAQ.md#question-6-not-flashable-x96-mini-version) for more info.
 * The R95S seems solid too, but has less testing
-* Half of the T95s1 boxes have been coming unable to flash, I no longer recommend this box.
+* Half of the T95s1 boxes have been coming unable to flash, I do not recommend this box anymore and no longer release roms for it.
 See the [Device-list](https://github.com/Map-A-Droid/MAD-device-list) for more boxes.
 
 # Download ROM
