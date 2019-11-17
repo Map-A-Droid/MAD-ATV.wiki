@@ -23,7 +23,6 @@ We have worked on some mostly pre-configured ROMs for scanning with MAD. Here th
 * Linux/osX: Make your own boot card manually with directions from [here](https://www.cnx-software.com/2016/11/19/how-to-create-a-bootable-recovery-sd-card-for-amlogic-tv-boxes/)
 
 # README
-* If you have a T-95s you want this [README](https://github.com/Map-A-Droid/MAD-ATV/blob/master/README_t95s.md) <br>
 * For instructions on setting up the box use this [README](https://github.com/Map-A-Droid/MAD-ATV/blob/master/README_installation.md) <br>
 * If you have issues, please see the [FAQ](https://github.com/Map-A-Droid/MAD-ATV/blob/master/FAQ.md)
 * To learn about files you can use to customize the MAD rom, see [this page:](https://github.com/Map-A-Droid/MAD-ATV/blob/master/README_madfiles.md)
