@@ -15,6 +15,8 @@ See the [Device-list](https://github.com/Map-A-Droid/MAD-device-list) for more b
 We have worked on some mostly pre-configured ROMs for scanning with MAD. Here they are!
 <br>The first step is to download the right ROM for your box.
 <br>Click [releases](https://github.com/Map-A-Droid/MAD-ATV/releases) to find them.
+<br> use s905w download for x96mini, a95xf1, or other s905w CPU
+<br> use s905x download for R95S or other s905x CPU
 
 # Flashing instructions
 <br>I Recommend the USB burn tool but you have 2 options for windows and one for Linux/osX:
