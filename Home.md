@@ -7,7 +7,7 @@ Welcome to the MAD-ATV wiki!
 * The a95xf1 has had wide testing with no problems! This is what I recommend.
 
 * We have had a lot of good experience with the X96 mini until while back. The new model boards are unflashable. See [FAQ #6](https://github.com/Map-A-Droid/MAD-ATV/blob/master/FAQ.md#question-6-not-flashable-x96-mini-version) for more info.
-* S912 rom is brand new and has basically no testing. Only known to work on tx9s.
+* S912 rom is brand new and has basically no testing. Only known to work on 2gb/8gb tx9s, no information about units it does not work on.
 * The R95S seems solid too, but has less testing
 * Half of the T95s1 boxes have been coming unable to flash, I do not recommend this box anymore and no longer release roms for it.
 See the [Device-list](https://github.com/Map-A-Droid/MAD-device-list) for more boxes.
