@@ -4,20 +4,22 @@ Welcome to the MAD-ATV wiki!
 # Which box should I buy?
 * Make sure whatever you buy has 2gb of ram!
 
-* The a95xf1 has had wide testing with no problems! This is what I recommend.
-
-* We have had a lot of good experience with the X96 mini until while back. The new model boards are unflashable. See [FAQ #6](https://github.com/Map-A-Droid/MAD-ATV/blob/master/FAQ.md#question-6-not-flashable-x96-mini-version) for more info.
-* S912 rom is brand new and has basically no testing. Only known to work on 2gb/8gb tx9s, no information about units it does not work on.
-* The R95S seems solid too, but has less testing
-* Half of the T95s1 boxes have been coming unable to flash, I do not recommend this box anymore and no longer release roms for it.
+* The a95xf1 has had wide testing with no problems!
+* tx9s costs as much as a95xf1 but outperforms it with its faster cpu. Many people recommend this box now.
+* We have had a lot of good experience with the X96 mini until while back. The new model boards are unflashable. If you get yours from cec you are definitely safe. See [FAQ #6](https://github.com/Map-A-Droid/MAD-ATV/blob/master/FAQ.md#question-6-not-flashable-x96-mini-version) for more info.
+* The R95S s905x works well in 32bit but there is no 64bit
+* do not buy T95s1 boxes
 See the [Device-list](https://github.com/Map-A-Droid/MAD-device-list) for more boxes.
 
 # Download ROM
 We have worked on some mostly pre-configured ROMs for scanning with MAD. Here they are!
 <br>The first step is to download the right ROM for your box.
+<br>There are 32bit and 64bit ROMs. The 64bit rom is newer and is running well, but has no wifi. Eventually Niantic will stop supporting 32bit.
 <br>Click [releases](https://github.com/Map-A-Droid/MAD-ATV/releases) to find them.
 <br> use s905w download for x96mini, a95xf1, or other s905w CPU
+<br> usr s912 download for tx9s and maybe some other non lpddr boxes
 <br> use s905x download for R95S or other s905x CPU
+
 
 # Flashing instructions
 <br>I Recommend the USB burn tool but you have 2 options for windows and one for Linux/osX:
