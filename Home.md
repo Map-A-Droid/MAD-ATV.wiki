@@ -30,7 +30,8 @@ We have worked on some mostly pre-configured ROMs for scanning with MAD. Here th
 # README
 * For instructions on setting up the box use this [README](https://github.com/Map-A-Droid/MAD-ATV/blob/master/README_installation.md) <br>
 * If you have issues, please see the [FAQ](https://github.com/Map-A-Droid/MAD-ATV/blob/master/FAQ.md)
-* To learn about files you can use to customize the MAD rom, see [this page:](https://github.com/Map-A-Droid/MAD-ATV/blob/master/README_madfiles.md)
+* To learn about files you can use to customize the MAD rom, see [this page](https://github.com/Map-A-Droid/MAD-ATV/blob/master/README_madfiles.md)
+* To learn about pimped ATV setups (relays, fans, power management, etc) see [beavis' pimpmyatv repo](https://github.com/madBeavis/PimpMyAtv/)
 
 # Helping improve README files
 All of the READMEs were added to the git instead of the wiki so that you can submit PR's to make things better. If somebody has fixes or updates for the READMEs or wants to add pictures to them, please submit PRs. Also please help fill in the FAQ!
