@@ -1,5 +1,5 @@
 Welcome to the MAD-ATV wiki!
-![MAD-Banner](https://raw.githubusercontent.com/Map-A-Droid/MAD/master/static/banner_small_web.png)
+![MAD-Banner](https://raw.githubusercontent.com/Map-A-Droid/MAD/master/static/madmin/static/banner_small_web.png)
 
 # Which box should I buy?
 * Make sure whatever you buy has 2gb of ram!
